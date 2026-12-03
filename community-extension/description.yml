@@ -11,7 +11,7 @@ extension:
 
 repo:
   github: shijianjs/duckfn-kuva
-  ref: 5fd677c70d5572f61eab5d44ce9a157708d15486
+  ref: f5414462711a64f414bca0b27c9ad56aafc9a013
 
 docs:
   hello_world: |

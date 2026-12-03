@@ -32,7 +32,7 @@ depends on it).
    `customFields.repoUrl`). It ships pointing at the template's own repository; change it to yours.
 2. `tagline` in `docusaurus.config.ts`, plus the copyright line in the footer and in
    `i18n/zh-Hans/docusaurus-theme-classic/footer.json`.
-3. The brand: `static/img/logo.png` is this project's own mark, and the brand palette in
+3. The brand: `static/img/logo.svg` is this project's own mark, and the brand palette in
    `src/css/custom.css` was picked to match it — replace both together, or neither. The kit's
    `--duckfn-*` tokens (imported at the top of that file) carry the same blue; override them there if
    your mark uses another colour.

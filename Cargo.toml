@@ -252,4 +252,4 @@ chrono = "0.4"
 # Rather than counting angle brackets by hand, this hands the job to a mature parser. Compiled for
 # `cargo test` only; it never lands in the extension binary.
 [dev-dependencies]
-quick-xml = "0.42.0"
+quick-xml = "0.43.0"

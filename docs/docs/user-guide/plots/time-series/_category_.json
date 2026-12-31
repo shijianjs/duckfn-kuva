@@ -1,4 +1,8 @@
 {
   "label": "Time series",
-  "position": 4
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Plots whose x-axis is time: candles, calendars, waterfalls, gantt charts and stacked areas."
+  }
 }

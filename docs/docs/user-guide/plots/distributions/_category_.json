@@ -1,4 +1,8 @@
 {
   "label": "Distributions",
-  "position": 1
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Distribution plots: histograms, densities, box plots, violins, ECDFs and other one-variable summaries."
+  }
 }

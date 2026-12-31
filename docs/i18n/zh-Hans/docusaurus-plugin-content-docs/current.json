@@ -58,5 +58,37 @@
   "sidebar.userGuide.category.Versions.link.generated-index.description": {
     "message": "每个版本一页，最新的在前：改了什么、对应哪一版 kuva、去哪里看 diff。完整对照表在总览页。",
     "description": "The generated-index page description for category 'Versions' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Distributions.link.generated-index.description": {
+    "message": "分布图：直方图、密度图、箱线图、小提琴图、ECDF 以及其它单变量摘要图。",
+    "description": "The generated-index page description for category 'Distributions' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Relationships & correlation.link.generated-index.description": {
+    "message": "两个或多个变量之间的关系图：散点图、折线图、序列图与相关性图。",
+    "description": "The generated-index page description for category 'Relationships & correlation' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Categorical & comparison.link.generated-index.description": {
+    "message": "类别值与对比图：柱状图、饼图、漏斗图、雷达图、马赛克图等。",
+    "description": "The generated-index page description for category 'Categorical & comparison' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Time series.link.generated-index.description": {
+    "message": "横轴为时间的图：K 线、日历、瀑布图、甘特图与堆叠面积图。",
+    "description": "The generated-index page description for category 'Time series' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Statistical & model evaluation.link.generated-index.description": {
+    "message": "统计与模型评估图：ROC、PR、森林图、火山图与生存曲线。",
+    "description": "The generated-index page description for category 'Statistical & model evaluation' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Hierarchical & network.link.generated-index.description": {
+    "message": "层级与网络图：矩形树图、旭日图、桑基图、弦图与网络图。",
+    "description": "The generated-index page description for category 'Hierarchical & network' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.3D.link.generated-index.description": {
+    "message": "三维图：3D 散点图与曲面图。",
+    "description": "The generated-index page description for category '3D' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.Composite & utility.link.generated-index.description": {
+    "message": "组合与工具图：图例、文本、砖块图、共线性图以及组合图。",
+    "description": "The generated-index page description for category 'Composite & utility' in sidebar 'userGuide'"
   }
 }

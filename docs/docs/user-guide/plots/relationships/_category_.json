@@ -1,4 +1,8 @@
 {
   "label": "Relationships & correlation",
-  "position": 2
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Scatter, line, series and correlation plots for two or more variables."
+  }
 }

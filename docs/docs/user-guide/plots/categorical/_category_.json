@@ -1,4 +1,8 @@
 {
   "label": "Categorical & comparison",
-  "position": 3
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Charts for categorical values and comparisons: bars, pies, funnels, radar, mosaics and more."
+  }
 }

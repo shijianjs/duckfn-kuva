@@ -1,4 +1,8 @@
 {
   "label": "Statistical & model evaluation",
-  "position": 5
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Statistical and model-evaluation charts: ROC, PR, forest, volcano and survival plots."
+  }
 }

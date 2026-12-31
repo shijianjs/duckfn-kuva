@@ -1,4 +1,8 @@
 {
   "label": "Composite & utility",
-  "position": 8
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "Composite and utility charts: legends, text, bricks, synteny and composite figures."
+  }
 }
